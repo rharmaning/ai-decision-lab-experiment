@@ -1,0 +1,26 @@
+{
+  "name": "ai-decision-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/evidence.test.mjs",
+    "decide": "tsx src/decide.ts",
+    "eval": "tsx src/evaluate.ts",
+    "think": "tsx src/think.ts",
+    "compare": "tsx src/compare.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "openai": "^6.29.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

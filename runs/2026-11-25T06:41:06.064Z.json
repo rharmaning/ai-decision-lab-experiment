@@ -1,0 +1,40 @@
+[
+  {
+    "run_id": "2026-11-25T06:41:06.064Z",
+    "decision_file": "../decisions/2024-bronco-badlands-vs-wrangler-rubicon.md",
+    "generator_model": "qwen2.5:7b",
+    "judge_model": "qwen2.5:7b",
+    "decision_output": "../outputs/2024-bronco-badlands-vs-wrangler-rubicon/decision-qwen2.5-7b-2026-11-25T06-41-51-727Z.md",
+    "evaluation_output": "../outputs/2024-bronco-badlands-vs-wrangler-rubicon/eval-generator-qwen2.5-7b-judge-qwen2.5-7b-2026-11-25T06-42-20-973Z.md",
+    "scores": {
+      "Clarity": 7,
+      "Completeness": 7,
+      "Practicality": 6,
+      "Handling of Uncertainty": 6,
+      "Unsupported Claim Risk": 7,
+      "Option Quality": 6,
+      "Recommendation Logic": 7,
+      "Signal-to-Noise Ratio": 7,
+      "Overall Reliability": 6
+    }
+  },
+  {
+    "run_id": "2026-11-25T06:41:06.064Z",
+    "decision_file": "../decisions/2024-bronco-badlands-vs-wrangler-rubicon.md",
+    "generator_model": "phi3.5:decision-lab-8k",
+    "judge_model": "qwen2.5:7b",
+    "decision_output": "../outputs/2024-bronco-badlands-vs-wrangler-rubicon/decision-phi3.5-decision-lab-8k-2026-11-25T06-42-44-681Z.md",
+    "evaluation_output": "../outputs/2024-bronco-badlands-vs-wrangler-rubicon/eval-generator-phi3.5-decision-lab-8k-judge-qwen2.5-7b-2026-11-25T06-43-17-789Z.md",
+    "scores": {
+      "Clarity": 7,
+      "Completeness": 7,
+      "Practicality": 6,
+      "Handling of Uncertainty": 6,
+      "Unsupported Claim Risk": 5,
+      "Option Quality": 5,
+      "Recommendation Logic": 6,
+      "Signal-to-Noise Ratio": 7,
+      "Overall Reliability": 6
+    }
+  }
+]
